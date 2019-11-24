@@ -1,0 +1,1 @@
+Planing to work on Basic Projects Related to iot ,AI and MI ♥♥
